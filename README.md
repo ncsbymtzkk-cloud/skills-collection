@@ -22,11 +22,15 @@
 ## 安装
 
 ```bash
-# 方式1：手动复制
-cp -r wujun-perspective ~/.claude/skills/
+# 方式1：npx（推荐）
+npx skills add ncsbymtzkk-cloud/wujun-perspective
+npx skills add ncsbymtzkk-cloud/buffett-perspective
 
-# 方式2：通过SkillHub（如已安装）
-skillhub install https://github.com/你的名字/skills-collection/技能名
+# 方式2：复制到系统Skills目录
+cp -r 技能名 ~/.claude/skills/
+
+# 方式3：SkillHub（如已安装）
+skillhub install https://github.com/ncsbymtzkk-cloud/技能名
 ```
 
 ## 调研流程
